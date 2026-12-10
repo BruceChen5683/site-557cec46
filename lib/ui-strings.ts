@@ -17,6 +17,8 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
+  brand: "道家文化", menu: "菜单", skip: "跳到正文", credit: "由 ShipSite 构建", sources: "按用途选来源", questions: "常见问题", vesselAlt: "敞口器皿的两侧器壁围出可盛水的空间",
+  message: "留言内容", replyEmail: "回复邮箱（选填）", send: "提交留言", sending: "正在提交…", sent: "留言已保存。感谢你提供线索。", notSent: "留言未保存，请稍后再试。", limited: "留言过于频繁，请稍后再试。", invalid: "请核对留言内容和邮箱格式。",
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;

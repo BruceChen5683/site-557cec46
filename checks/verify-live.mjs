@@ -1,0 +1,14 @@
+import {chromium,webkit} from 'playwright';
+import assert from 'node:assert/strict';
+const url=process.env.SHIPSITE_URL, engine=process.env.SHIPSITE_BROWSER||'chromium';
+const browser=await ({chromium,webkit})[engine].launch({headless:true});
+const report={controls:[],overflow:[],consoleErrors:[],failedRequests:[]};
+try { for(const width of (engine==='chromium'?[1440,390]:[1440])){
+const ctx=await browser.newContext({viewport:{width,height:width===390?844:900},isMobile:width===390,hasTouch:width===390});
+if(width===390)await ctx.addInitScript(()=>{delete Navigator.prototype.gpu});
+const p=await ctx.newPage();p.on('console',m=>{if(m.type()==='error'&&!/report.only/i.test(m.text()))report.consoleErrors.push(m.text())});p.on('pageerror',e=>report.consoleErrors.push(e.message));p.on('response',r=>{if(r.url().startsWith(url)&&r.status()>=400)report.failedRequests.push(r.url()+': '+r.status())});p.on('requestfailed',r=>{if(r.url().startsWith(url)&&!r.failure()?.errorText.includes('ABORTED'))report.failedRequests.push(r.url())});
+for(const route of ['/','/yanjiu-mulu/','/daojia-sixiang/','/daojia-yu-ruijia/','/methodology/','/about/','/privacy/','/cookies/','/terms/','/contact/']){
+assert.equal((await p.goto(new URL(route,url).href)).status(),200);if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))report.overflow.push(route+width);
+const a=p.locator('a[href="#annotated-sources"]').first();if(await a.count()){await a.click();const target=p.locator('#annotated-sources:target');await target.waitFor();assert.ok(await target.locator('a[href^="https://"]').count());assert.ok(await target.evaluate(e=>e.getBoundingClientRect().top<innerHeight));report.controls.push({name:'source-index',ok:true,detail:route+' '+width+'px: linked sources in target'});}
+if(route==='/contact/'&&width===1440){const f=p.locator('form[data-shipsite-contact]');await f.locator('[name=email]').fill('review@example.org');await f.locator('textarea').fill('页面验收：核对陶器例子的章号。');const saved=p.waitForResponse(r=>r.url().endsWith('/api/_site/contact')&&r.request().method()==='POST');await f.locator('button[type=submit], button:not([type])').click();assert.equal((await saved).status(),201);await p.waitForFunction(()=>document.querySelector('form textarea')?.value==='');assert.ok((await p.locator('[data-shipsite-status]').textContent()).trim());report.controls.push({name:'contact',ok:true,detail:'message saved, fields cleared and status shown'});}}
+await ctx.close();}assert.ok(report.controls.some(x=>x.name==='source-index'));}catch(e){report.controls.push({name:'journey',ok:false,detail:e.message});process.exitCode=1}finally{await browser.close()}if(report.consoleErrors.length||report.failedRequests.length||report.overflow.length)process.exitCode=1;console.log('VERIFY_LIVE '+JSON.stringify(report));
