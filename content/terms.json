@@ -1,0 +1,34 @@
+{
+  "title": "道家文化｜使用条款",
+  "description": "了解本站文章的阅读用途、引用时应标明的出处，以及如何提出权利问题。",
+  "h1": "使用条款",
+  "heroText": "本站文章供阅读和查找资料使用。用于论文或教学前，请查阅所引原典或研究资料。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "citation",
+      "title": "引用本站文字",
+      "body": "引用本站的解读时，请注明文章标题和页面链接。引用古籍原文时，请按[资料来源与编校方法](/methodology/)核对篇章与所据版本。"
+    },
+    {
+      "id": "third-party-material",
+      "title": "第三方资料",
+      "body": "本站链接到外部文章或馆藏，不代表授予转载或再发布的许可。需要使用这些资料时，请查看原发布方载明的使用条件。"
+    },
+    {
+      "id": "rights-requests",
+      "title": "提出权利问题",
+      "body": "如认为本站内容涉及你的权利，请通过[联系与纠错](/contact/)提供页面链接、涉及的段落或资料，以及你提出请求的依据。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "使用条款",
+    "url": "https://site.example/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "道家文化"
+    }
+  }
+}

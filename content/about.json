@@ -1,0 +1,40 @@
+{
+  "title": "道家文化｜关于本站",
+  "description": "了解本站面向哪些读者、如何区分引文与解读，以及由谁负责编辑。",
+  "h1": "关于本站：道家文化",
+  "heroText": "这里为初读老子、想弄清概念和出处的读者提供中文入门读物。",
+  "ctas": [
+    {
+      "label": "从人物与经典读起",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "editorial-approach",
+      "title": "怎样编写",
+      "body": "正文把古籍引文和本站解读分开。遇到不同读法，可参照[资料来源与编校方法](/methodology/)核对所用版本。"
+    },
+    {
+      "id": "scope",
+      "title": "收录范围",
+      "body": "[道家文化研究目录](/yanjiu-mulu/)是查找资料的入口，不代替原书或论文全文。"
+    },
+    {
+      "id": "responsibility",
+      "title": "谁负责编辑",
+      "body": "道家文化是由站主运营的独立网站。对页面中的引文或解读有疑问，可通过[联系与纠错](/contact/)说明。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "关于本站：道家文化",
+    "url": "https://site.example/about/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "道家文化"
+    }
+  }
+}

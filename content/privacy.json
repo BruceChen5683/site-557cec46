@@ -1,0 +1,34 @@
+{
+  "title": "道家文化｜隐私说明",
+  "description": "了解留言内容的用途、怎样提出个人信息请求，以及离开本站后适用的隐私规则。",
+  "h1": "隐私说明",
+  "heroText": "阅读本站文章不需要填写姓名或联系方式。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "messages",
+      "title": "留言用途",
+      "body": "站主使用你提交的留言内容核对问题，并通过你自愿提供的联系方式答复。请勿在留言中附上证件号码、密码或他人的私人资料。"
+    },
+    {
+      "id": "requests",
+      "title": "个人信息请求",
+      "body": "如需查询、更正或删除留言中的个人信息，请通过[联系与纠错表单](/contact/)说明请求，并提供原留言的大致提交时间和主题。"
+    },
+    {
+      "id": "external-sites",
+      "title": "外部资料链接",
+      "body": "从[研究目录](/yanjiu-mulu/)打开外部资料后，访问行为受目标网站的隐私规则约束。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "隐私说明",
+    "url": "https://site.example/privacy/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "道家文化"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "道家文化",
+  "short_name": "道家文化",
+  "description": "从核心概念入门，理清老子、庄子与经典的关系，对照儒道思想，并沿可点击的出处继续阅读。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7faf8",
+  "theme_color": "#f7faf8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
