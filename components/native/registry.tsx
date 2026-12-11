@@ -8,6 +8,7 @@ import HomePage from "./HomePage";
 import AboutPage from "./AboutPage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
+import ZhuangziRumenPage from "./ZhuangziRumenPage";
 import DaojiaSixiangPage from "./DaojiaSixiangPage";
 import DaojiaYuRuijiaPage from "./DaojiaYuRuijiaPage";
 import MethodologyPage from "./MethodologyPage";
@@ -30,6 +31,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/about/": AboutPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/zhuangzi-rumen/": ZhuangziRumenPage,
   "/daojia-sixiang/": DaojiaSixiangPage,
   "/daojia-yu-ruijia/": DaojiaYuRuijiaPage,
   "/methodology/": MethodologyPage,

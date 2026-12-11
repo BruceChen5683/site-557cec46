@@ -294,6 +294,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/zhuangzi-rumen/",
+      "contentKey": "zhuangzi-rumen",
+      "role": "guide",
+      "title": "庄子入门：从《养生主》的庖丁解牛读起",
+      "description": "第一次读《庄子》，不妨先读完《养生主》里的庖丁解牛。圈出文惠君开头的提问和结尾的领会，跟着庖丁看他如何从看见整头牛到辨认间隙，再用他遇到难处时放慢动作的原文，检验「熟能生巧」能解释到哪里。读完示范，直接打开《养生主》，自己判断泽雉的处境是谁在评价。",
+      "index": true,
+      "navLabel": "庄子入门",
+      "lastModified": "2026-12-11",
+      "canonical": "/zhuangzi-rumen/"
     }
   ],
   "nav": [
@@ -539,6 +550,10 @@
         {
           "label": "研究目录",
           "href": "/yanjiu-mulu/"
+        },
+        {
+          "label": "庄子入门",
+          "href": "/zhuangzi-rumen/"
         }
       ]
     },
@@ -577,5 +592,8 @@
       ]
     }
   ],
-  "footerNote": "道家文化由站主独立运营。"
+  "footerNote": "道家文化由站主独立运营。",
+  "analyticsTags": {
+    "ga4": "G-QE2374BXFH"
+  }
 }
