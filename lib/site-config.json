@@ -1,0 +1,581 @@
+{
+  "title": "道家文化：核心思想、人物与经典入门",
+  "description": "从核心概念入门，理清老子、庄子与经典的关系，对照儒道思想，并沿可点击的出处继续阅读。",
+  "brandName": "道家文化",
+  "domain": "site-557cec46.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "道家文化：核心思想、人物与经典｜免费入门",
+      "description": "道家文化免费入门：从老子、庄子认识道、无为与自然，分清道家与儒家、道教，并循章篇回查出处。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "道家文化入门",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:0f9cd9437baa9b6530ee5121aa75bc1e37d866f4f8770a97b0d62377d1219b32",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/daojia-sixiang/",
+      "contentKey": "daojia-sixiang",
+      "title": "道家文化：道家思想核心｜从原文读懂道与无为",
+      "description": "从《道德经》和《庄子》的原文读懂道家思想核心，辨析道、无为与自然，并分清先秦文本、汉代分类和魏晋注解。",
+      "index": true,
+      "canonical": "/daojia-sixiang/",
+      "navLabel": "核心思想",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:acab94acefb71c6c2e16e82064ead8b9e61eb7f42f042ea64b7e549a3aefd600",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/daojia-yu-ruijia/",
+      "contentKey": "daojia-yu-ruijia",
+      "title": "道家文化：道家与儒家的区别｜儒道对照",
+      "description": "从修养、礼与治国入手理解道家与儒家的区别，对读《老子》和《论语》，再看两种传统如何被归类。",
+      "index": true,
+      "canonical": "/daojia-yu-ruijia/",
+      "navLabel": "儒道对照",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:2ebb84114ad708a824982db4c9760d1b26f457ea1bb776f6e211ddc1ad4b43a3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/yanjiu-mulu/",
+      "contentKey": "yanjiu-mulu",
+      "title": "道家文化研究目录：经典原文、注本与学术导读",
+      "description": "道家文化研究从哪里查起？按查原句、比版本、读注释和找论文挑选来源，附资料用途、阅读顺序和站内导读。",
+      "index": true,
+      "canonical": "/yanjiu-mulu/",
+      "navLabel": "研究目录",
+      "role": "directory",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4383f3a9f4a76f7280ce05c43a2075ff8cf8c344f833fa7bd7ac994924f6acb4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "道家文化资料来源与编校方法｜版本、引文与纠错",
+      "description": "道家文化资料来源与编校方法：了解古籍、注本与现代研究各能说明什么，用王弼本示例核对引文，并了解如何报告错引或异文。",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "编校方法",
+      "role": "article",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:cad25d1399c8aa2bcc60e20b340797d505967a30384d188b2572d1ce1ea8f42b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "道家文化｜关于本站",
+      "description": "了解本站面向哪些读者、如何区分引文与解读，以及由谁负责编辑。",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "关于本站",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:9ad83ef0f7a950a4afe25dd01abd57517e45a571f246ce5528475949808fbdd5",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "道家文化｜联系与纠错",
+      "description": "通过留言表单报告引文、释义或链接问题，或推荐一条可核对的资料。",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "联系与纠错",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:72bd4b20596a41bdc5ad7267945eed9d391afb2019a2771a4df058c85832a41e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "道家文化｜隐私说明",
+      "description": "了解留言内容的用途、怎样提出个人信息请求，以及离开本站后适用的隐私规则。",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "隐私说明",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:757bbdc6b85bd9151b819df268dd0d12660960c30fb5ff46f60458759dfdffbb",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "道家文化｜使用条款",
+      "description": "了解本站文章的阅读用途、引用时应标明的出处，以及如何提出权利问题。",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "使用条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:fbab7f56cabfea5ee5c3bd5d346ba2a0e712692ad8f4e1373d1342a32701a82f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "道家文化｜浏览器存储说明",
+      "description": "了解如何清除道家文化的站点数据，以及打开外部资料时适用哪些规则。",
+      "index": false,
+      "canonical": "/https://site.example/cookies/",
+      "navLabel": "道家文化｜浏览器存储说明",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e511403aebf989072a8d08a66699c4224739690779196ada45da25996970032d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    }
+  ],
+  "nav": [
+    {
+      "label": "道家文化入门",
+      "href": "/"
+    }
+  ],
+  "navGroups": [
+    {
+      "label": "指南",
+      "items": [
+        {
+          "label": "编校方法",
+          "href": "/methodology/"
+        },
+        {
+          "label": "核心思想",
+          "href": "/daojia-sixiang/"
+        },
+        {
+          "label": "儒道对照",
+          "href": "/daojia-yu-ruijia/"
+        },
+        {
+          "label": "研究目录",
+          "href": "/yanjiu-mulu/"
+        }
+      ]
+    }
+  ],
+  "navMore": [],
+  "design": {
+    "background": "#f7faf8",
+    "surface": "#dcece6",
+    "text": "#142d29",
+    "accent": "#145449",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.34,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#f7faf8",
+      "surface": "#dcece6",
+      "text": "#142d29",
+      "accent": "#145449",
+      "secondary": "#b1dfc4",
+      "gradient": {
+        "angle": 195,
+        "from": "#dce6e3",
+        "to": "#b3c8c4"
+      },
+      "font": "'PingFang SC', 'Microsoft YaHei', sans-serif",
+      "headingFont": "'Source Han Serif SC', 'Songti SC', serif"
+    },
+    "variantDefaults": {
+      "hero": "深青并读题面，白色标题与开口器形呼应"
+    },
+    "aestheticDirection": "器中留空",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.2
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "陶器为什么能盛水",
+      "lede": "从章句读到解释，再回到原文。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "capability": "source-index"
+        },
+        {
+          "type": "prose"
+        },
+        {
+          "type": "actions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {},
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "source-index",
+      "title": "按用途选来源",
+      "jtbd": "激活目录原生锚点后，视口与焦点移至资料注记，读者可打开所选来源。",
+      "inputs": [],
+      "output": {
+        "label": "资料注记",
+        "description": "带资料名称和原始链接的定稿书目"
+      },
+      "acceptance": [
+        {
+          "id": "open-sources",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "a[href='#annotated-sources']"
+            },
+            {
+              "do": "assert-count",
+              "target": "#annotated-sources:target a[href^='https://']",
+              "min": 1
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "只移动本页阅读位置。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": false,
+    "requiredCapabilityOperations": [],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "1afb102abaca75bd4719441bdb8d18c8be81be309bc984dfa84e6ae46116574b",
+  "assetPlan": [
+    {
+      "path": "/images/entities/government.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "government",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ritual.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ritual",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cultivation.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cultivation",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#f7faf8;--surface:#dcece6;--text:#142d29;--accent:#145449;--small:15px;--body:18px;--measure:36em;--width:1160px}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:18px/1.8 'PingFang SC','Microsoft YaHei',sans-serif}h1,h2,h3{font-family:'Source Han Serif SC','Songti SC',serif;font-weight:600;text-wrap:balance;line-height:1.23}h1{font-size:clamp(36px,5vw,64px)}h2{font-size:32px}h3{font-size:24px}p,li{max-width:36em;text-wrap:pretty}a{color:var(--accent);text-underline-offset:.22em}a:hover{color:#083e33}:focus-visible{outline:3px solid currentColor;outline-offset:4px}button,[data-cta=primary]{min-height:44px;border-radius:4px;padding:10px 24px;background:var(--accent);color:white}button:hover,[data-cta=primary]:hover{background:#0c4037;color:white}button:active,[data-cta=primary]:active{background:#062d27}button:disabled{background:#65827c}.container{width:min(calc(100% - 40px),1160px);margin-inline:auto}section{margin-block:72px}small{font-size:15px}@media(max-width:700px){section{margin-block:48px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "source-index"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Source+Han+Serif+SC:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "阅读",
+      "links": [
+        {
+          "label": "道家文化入门",
+          "href": "/"
+        },
+        {
+          "label": "核心思想",
+          "href": "/daojia-sixiang/"
+        },
+        {
+          "label": "儒道对照",
+          "href": "/daojia-yu-ruijia/"
+        },
+        {
+          "label": "研究目录",
+          "href": "/yanjiu-mulu/"
+        }
+      ]
+    },
+    {
+      "title": "编校与联系",
+      "links": [
+        {
+          "label": "编校方法",
+          "href": "/methodology/"
+        },
+        {
+          "label": "关于本站",
+          "href": "/about/"
+        },
+        {
+          "label": "联系与纠错",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "使用说明",
+      "links": [
+        {
+          "label": "隐私说明",
+          "href": "/privacy/"
+        },
+        {
+          "label": "使用条款",
+          "href": "/terms/"
+        },
+        {
+          "label": "浏览器存储说明",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "道家文化由站主独立运营。"
+}

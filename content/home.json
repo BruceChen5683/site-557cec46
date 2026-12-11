@@ -1,0 +1,236 @@
+{
+  "title": "道家文化：核心思想、人物与经典｜免费入门",
+  "description": "道家文化免费入门：从老子、庄子认识道、无为与自然，分清道家与儒家、道教，并循章篇回查出处。",
+  "h1": "道家文化：核心思想、人物与经典入门",
+  "heroText": "这里说的道家文化，首先指围绕「道」展开的一支中国思想传统。读这些古书，可以从一个问题入手：事情怎样发展，人的行动又怎样配合或改变这种发展？全文免费阅读。",
+  "ctas": [
+    {
+      "label": "读懂核心思想",
+      "href": "/daojia-sixiang/",
+      "primary": true
+    },
+    {
+      "label": "按问题找阅读资料",
+      "href": "/yanjiu-mulu/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "先看一个例子",
+      "body": "[《道德经》第十一章](https://zh.wikisource.org/wiki/道德經_(王弼本)#十一章)用车轮、陶器和屋室说明：看得见的材料和留出的空处，可以一起成就器物的用途。",
+      "items": [
+        {
+          "title": "陶器为什么能盛水",
+          "body": "泥土围出器壁，水却盛在中间没有泥土的地方。只盯着做器用掉多少泥，就漏掉了装水所需的空间。"
+        },
+        {
+          "title": "把例子放回全章",
+          "body": "车毂留孔用来装轴，屋子开门窗供人进出和采光。空处的位置要合用，并不是留得越多越好。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "「道家」指什么",
+      "body": "古书成书的时间，与后人给它分类的时间，是两回事。",
+      "items": [
+        {
+          "title": "先有文本，后有分类",
+          "body": "据[斯坦福哲学百科的道家条目](https://plato.stanford.edu/entries/daoism/)，汉代史家用「道家」归类更早的思想。读到这个名称，不必想象作者们曾共同宣布成立一个学派，或订出一套章程。"
+        },
+        {
+          "title": "仍有人重读这些书",
+          "body": "魏晋玄学把《老子》《庄子》与《周易》放在同一讨论范围。按[斯坦福哲学百科的玄学条目](https://plato.stanford.edu/entries/neo-daoism/)，这些讨论容纳不同立场，不能一概视为反对孔子。"
+        },
+        {
+          "title": "分开记录两个时代",
+          "body": "读书笔记可分两栏：一栏记古书中实际说了什么，一栏记后世读者如何解释。后世的争论有自己的背景，不宜直接拿来补写早期作者的生平。"
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "道、自然与无为",
+      "body": "读道家思想，先看词语在句中做什么，再试着用自己的话解释。以下是三个可以回到原文检验的读法。",
+      "items": [
+        {
+          "title": "道：留意名称的限度",
+          "body": "[第一章](https://zh.wikisource.org/wiki/道德經_(王弼本)#一章)把可以说出的道和恒常的道放在一起，又以类似的句式谈名。读时可问：给事物起了名，是否就说尽了它？"
+        },
+        {
+          "title": "自然：看是谁自己如此",
+          "body": "[第十七章](https://zh.wikisource.org/wiki/道德經_(王弼本)#十七章)让百姓在事情办成后说自己就是如此。这里宜先读成「自己如此」，不要只按今天的用法想到山水草木。"
+        },
+        {
+          "title": "无为：看减少了哪种作为",
+          "body": "[第二章](https://zh.wikisource.org/wiki/道德經_(王弼本)#二章)写圣人处无为之事，后面仍说到做事与功成。顺着上下句读，问题便从「做不做」转向「做成以后要不要居功」。"
+        },
+        {
+          "title": "用哪一句检验理解",
+          "body": "读到另一章时，再看谈的是圣人处世还是治理。先标出谁在行动、行为影响了谁，再判断上一章的解释能否用在这里。"
+        }
+      ]
+    },
+    {
+      "id": "people-texts",
+      "title": "人物与书怎么对应",
+      "body": "老子、庄子可以指人物；书名号里的《老子》《庄子》则指作品。做笔记时，先标明你正在说哪一种。",
+      "items": [
+        {
+          "title": "《老子》就是哪本书",
+          "body": "《老子》也是《道德经》的书名。读书时可按章记录。像[第八章](https://zh.wikisource.org/wiki/道德經_(王弼本)#八章)以水利万物而不争作比，从水的行为读起，再想它怎样指向人的处世。"
+        },
+        {
+          "title": "《庄子》可以从哪篇读起",
+          "body": "[《庄子·逍遥游》](https://zh.wikisource.org/wiki/莊子/逍遙遊)写惠子嫌葫芦太大、不便作瓢，庄子却想到借它浮游。先辨清谁在说话，再看两人各用什么标准判断有用。"
+        },
+        {
+          "title": "别把书名当成署名证明",
+          "body": "[道家条目](https://plato.stanford.edu/entries/daoism/)用传统归名介绍两部经典。转述一段时，写「某书某章写道」比直接断定「某人当时说过」更贴近手里的材料。"
+        }
+      ]
+    },
+    {
+      "id": "relationships",
+      "title": "与儒家、道教的关系",
+      "body": "比较之前，先说明你在比什么：同一问题的两种回答，还是一部经典在不同传统中的用途？",
+      "items": [
+        {
+          "title": "比较道家与儒家",
+          "body": "[斯坦福哲学百科的道家条目](https://plato.stanford.edu/entries/daoism/)从礼和社会规范切入，讨论早期思想争论。可到[儒道对照](/daojia-yu-ruijia/)沿同一问题读下去，避免用人物性格替代文本差异。"
+        },
+        {
+          "title": "辨析道家与道教",
+          "body": "谈早期思想时，可把重点放在经典论证；谈道教，则还会遇到宗教传承和仪式。[道教条目](https://plato.stanford.edu/entries/daoism-religion/)指出，哲学与宗教的现代分法并不能切断传统中的联系。"
+        },
+        {
+          "title": "同一本书能进入两种讨论",
+          "body": "例如，[道教条目](https://plato.stanford.edu/entries/daoism-religion/)把《道德经》列入宗教传统的古典来源。查资料时，若问题是后人如何使用这部书，就应继续找那个时代的材料。"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "怎样回查出处",
+      "body": "试着用[维基文库所载王弼本](https://zh.wikisource.org/wiki/道德經_(王弼本))做一次核对：找到章号，再分清经文和王弼的注文。",
+      "items": [
+        {"title":"核对原句和章号","body":"[维基文库所载《道德经》第十一章](https://zh.wikisource.org/wiki/道德經_(王弼本)#十一章)"},
+        {"title":"了解思想背景","body":"[斯坦福哲学百科的道家条目](https://plato.stanford.edu/entries/daoism/)"}
+      ],
+      "steps": [
+        {
+          "title": "先抄正文的定位信息",
+          "body": "例如遇到「见素抱朴」，先记第十九章与所据版本。网页是查找入口，书名、版本和章号才是换一个阅读入口也用得上的线索。"
+        },
+        {
+          "title": "再标出解释来自哪里",
+          "body": "该章在正文下接着解释素、朴等词。若采用王弼的读法，笔记应标「王弼注」。如需判断本站何时引用原文、何时转述，可查[编校方法](/methodology/)。"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "读古文卡在一个字上怎么办？",
+      "answer": "先标出来，读完这个句子和紧接的下一句。若不影响你复述段落，可以稍后再查字义；若是决定句意的字，再比较注解。"
+    },
+    {
+      "question": "做读书笔记时可以怎样记下不同解释？",
+      "answer": "把每个解释写成一句可检验的白话，并另记它能解释哪些字、在哪一句遇到困难。暂时无法判断时，两条都保留。"
+    },
+    {
+      "question": "发现篇名或引文有误怎么办？",
+      "answer": "到[联系与纠错](/contact/)说明页面位置、建议改法和可核对的出处。有多个版本时，请注明你用的是哪一个。"
+    },
+    {
+      "question": "不同白话译本可以交替读吗？",
+      "answer": "可以。比较时挑同一段，先各自读完再对照，尤其留意哪一版把古文中省略的主语补了出来。不要拼接不同译文来当作一次引用。"
+    },
+    {
+      "question": "谁运营这个网站？",
+      "answer": "道家文化是由站主运营的独立网站。可在[关于本站](/about/)了解网站定位。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "道家文化",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "道家文化",
+        "url": "https://site.example/",
+        "inLanguage": "zh-CN",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://site.example/#article",
+        "headline": "道家文化：核心思想、人物与经典入门",
+        "mainEntityOfPage": "https://site.example/",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@id": "https://site.example/#organization"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "读古文卡在一个字上怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "先标出来，读完这个句子和紧接的下一句。若不影响你复述段落，可以稍后再查字义；若是决定句意的字，再比较注解。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "做读书笔记时可以怎样记下不同解释？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "把每个解释写成一句可检验的白话，并另记它能解释哪些字、在哪一句遇到困难。暂时无法判断时，两条都保留。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "发现篇名或引文有误怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "到<a href=\"/contact/\">联系与纠错</a>说明页面位置、建议改法和可核对的出处。有多个版本时，请注明你用的是哪一个。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "不同白话译本可以交替读吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。比较时挑同一段，先各自读完再对照，尤其留意哪一版把古文中省略的主语补了出来。不要拼接不同译文来当作一次引用。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "谁运营这个网站？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "道家文化是由站主运营的独立网站。可在<a href=\"/about/\">关于本站</a>了解网站定位。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

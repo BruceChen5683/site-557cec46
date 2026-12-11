@@ -1,0 +1,34 @@
+{
+  "title": "道家文化｜联系与纠错",
+  "description": "通过留言表单报告引文、释义或链接问题，或推荐一条可核对的资料。",
+  "h1": "联系与纠错",
+  "heroText": "请用本页表单留言。若希望收到答复，请留下可接收回复的联系方式。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "report-an-error",
+      "title": "报告错误",
+      "body": "请附页面链接、段落标题和有疑问的句子。若是引文异文，可按[资料来源与编校方法](/methodology/)补充所据版本、篇名和页码。"
+    },
+    {
+      "id": "suggest-a-source",
+      "title": "推荐资料",
+      "body": "请写明作者、题名和可查阅的出处，并指出适合补入[道家文化研究目录](/yanjiu-mulu/)的主题。"
+    },
+    {
+      "id": "response",
+      "title": "受理范围",
+      "body": "留言没有固定回复时限。本站不代查付费全文，也不提供作业代写。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "联系与纠错",
+    "url": "https://site.example/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "道家文化"
+    }
+  }
+}
