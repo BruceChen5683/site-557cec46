@@ -30,6 +30,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/about/": AboutPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/zhuangzi-rumen/": DaojiaSixiangPage,
   "/daojia-sixiang/": DaojiaSixiangPage,
   "/daojia-yu-ruijia/": DaojiaYuRuijiaPage,
   "/methodology/": MethodologyPage,

@@ -294,6 +294,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/zhuangzi-rumen/",
+      "contentKey": "zhuangzi-rumen",
+      "role": "guide",
+      "title": "庄子入门：从《养生主》读懂庖丁解牛",
+      "description": "第一次读《庄子》，可以从《养生主》的庖丁解牛读起。先圈出文惠君的开场问话和结尾回应，再听庖丁怎样从看见整头牛转向辨认间隙，读到「虽然」时留意他为何放慢动作。导读把人物发言、原文转折和读者解释并排，示范怎样用一句反例检验「熟能生巧」的读法，最后到原篇用同样的方法读泽雉一段。",
+      "index": true,
+      "navLabel": "庄子入门",
+      "lastModified": "2026-12-11",
+      "canonical": "/zhuangzi-rumen/"
     }
   ],
   "nav": [
@@ -524,6 +535,10 @@
     {
       "title": "阅读",
       "links": [
+        {
+          "label": "庄子入门",
+          "href": "/zhuangzi-rumen/"
+        },
         {
           "label": "道家文化入门",
           "href": "/"
