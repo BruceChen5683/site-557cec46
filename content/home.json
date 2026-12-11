@@ -115,6 +115,10 @@
       "id": "sources",
       "title": "怎样回查出处",
       "body": "试着用[维基文库所载王弼本](https://zh.wikisource.org/wiki/道德經_(王弼本))做一次核对：找到章号，再分清经文和王弼的注文。",
+      "items": [
+        {"title":"核对原句和章号","body":"[维基文库所载《道德经》第十一章](https://zh.wikisource.org/wiki/道德經_(王弼本)#十一章)"},
+        {"title":"了解思想背景","body":"[斯坦福哲学百科的道家条目](https://plato.stanford.edu/entries/daoism/)"}
+      ],
       "steps": [
         {
           "title": "先抄正文的定位信息",
